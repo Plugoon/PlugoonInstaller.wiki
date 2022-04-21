@@ -1,3 +1,0 @@
-# German
-
-# English (Comming Soon)
