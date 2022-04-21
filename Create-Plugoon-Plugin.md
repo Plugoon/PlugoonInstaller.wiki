@@ -35,9 +35,9 @@ After creating your repository your page should look like this:
 
 ![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/GitHubCmd.png?raw=true)
 
-Keep the browser open, you will need it in the "Create Release" part.
+Keep the browser open, you will need it in [Create Release](https://github.com/Plugoon/PlugoonInstaller/wiki/Create-Plugoon-Plugin#create-release).
 
-### Create a local repository
+## Create a local repository
 1. You need to have [Git](https://git-scm.com/) installed to do this. If your Plugin has big files you'll also need [Git LFS](https://git-lfs.github.com/).
 
 2. Copy this code snippet:
@@ -52,7 +52,27 @@ git push -u origin main
 
 3. Open the git console in your plugin folder and paste the code snippet (right click into the console and paste). Don't forget to hit enter to pass in the last command before you close the console.
 
-## Create Release
+# Create Release
+1. Reload your repository page from [Upload to GitHub](https://github.com/Plugoon/PlugoonInstaller/wiki/Create-Plugoon-Plugin/_edit#upload-to-github)
+2. Go to tags
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/CreateTag.png)
+
+3. Create a new release
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/CreateTag2.png)
+
+4. Under "choose tag" write your tag name and select "+ Create new tag"
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/CreateTag3.png)
+
+5. Fill in your release information and hit ""
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/CreateTag4.png)
+
+After that you should be redirected to your release page. Keep this open. You will need it in the next step.
+
+# Add Release to Plugoon
 
 
 
