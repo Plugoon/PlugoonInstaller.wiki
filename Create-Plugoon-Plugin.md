@@ -66,7 +66,7 @@ git push -u origin main
 
 ![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/CreateTag3.png)
 
-5. Fill in your release information and hit ""
+5. Fill in your release information and hit "Publish release"
 
 ![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/CreateTag4.png)
 
