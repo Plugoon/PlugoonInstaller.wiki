@@ -22,3 +22,39 @@ After that you should see a new Plugin Folder in your Content Browser.
 Add your plugin content here.
 
 ![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/PluginsFolder.png?raw=true)
+
+# Upload to GitHub
+Plugoon only supports GitHub right now. (Other platforms may follow...)
+1. Go to your Github Account. [GitHub](https://github.com/) (Create one if you don't have one. It's free)
+2. Create a new Repo on Github. Make sure its public.
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/GitHubCreateRepo.png?raw=true)
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/GitHubCreateRepo2.png?raw=true)
+
+After creating your repository your page should look like this:
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/GitHubCmd.png?raw=true)
+
+Keep the browser open, you will need it in the "Create Release" part.
+
+### Create a local repository
+1. You need to have [Git](https://git-scm.com/) installed to do this. If your Plugin has big files you'll also need [Git LFS](https://git-lfs.github.com/).
+
+2. Copy this code snippet:
+```
+git init
+git add -A
+git commit -m "init"
+git branch -M main
+git remote add origin git@github.com:Veelos/MyAwesomePlugin.git
+git push -u origin main
+```
+
+3. Open the git console in your plugin folder and paste the code snippet (right click into the console and paste). Don't forget to hit enter to pass in the last command before you close the console.
+
+## Create Release
+
+
+
+
+
