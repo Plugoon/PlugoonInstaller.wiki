@@ -73,7 +73,28 @@ git push -u origin main
 After that you should be redirected to your release page. Keep this open. You will need it in the next step.
 
 # Add Release to Plugoon
+1. Go to "MyPlugins" and press the "Create Repo" button
 
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/PlugoonAddRelease1.png)
+
+2. Fill in your repo information and hit "Add" (The window won't close after you hit "add", you need to close it manually)
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/PlugoonAddRelease2.png)
+
+3. Select your created Repo and hit the "Add Package" button
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/PlugoonAddRelease3.png)
+
+4. Fill in the needed information and hit the "Add" button. (Close Window manually)
+In the URL use the zip file path from the GitHub release.
+The installer will track other installed Plugoon Plugins. You can add these plugins as dependencies if your plugin is based on another Plugoon plugin.
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/PlugoonAddRelease4.png)
+
+The Package is now created and will show up in the store
+
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/PlugoonAddRelease5.png)
+![](https://github.com/Veelos/ImageHoster/blob/master/Plugoon/Install/CreatePlugoonPlugin/PlugoonAddRelease6.png)
 
 
 
