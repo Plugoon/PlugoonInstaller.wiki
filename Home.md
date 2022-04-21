@@ -37,7 +37,7 @@ If you want to delete a plugin you need to shut down your unreal project and del
 ## My Plugins
 The "My Plugins" section is for developer who want to create their own plugins and add them to the installer.
 Here you can manage your plugins.
-Learn more...
+[Learn More...](https://github.com/Plugoon/PlugoonInstaller/wiki/Create-Plugoon-Plugin)
 
 
 
